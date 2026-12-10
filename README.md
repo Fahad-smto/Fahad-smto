@@ -4,7 +4,7 @@
 
 # Hi, I'm  simanto👋
 
-
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3178C6&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;MERN+Stack+Engineer;Building+Scalable+Production+Apps;TypeScript+%7C+Prisma+%7C+Docker" alt="Typing SVG" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=gradient&customColorList=6,11,20&text=&section=header" width="100%" />
 
