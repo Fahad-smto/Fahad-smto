@@ -11,7 +11,7 @@
 
 </div>
 
-# 🚀 About Me
+### 🚀 About Me
 
 I craft **high-performance, production-ready** web applications using the MERN stack, and I'm currently leveling up with **TypeScript**, **Prisma**, and **Docker** to bring type safety, robust data modeling, and containerized deployments to everything I build.
 
